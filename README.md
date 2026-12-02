@@ -24,7 +24,7 @@ User experience
 
 2. **Choose AI Platforms**
    Select the AI platforms for evaluation:
-   - Deepseek AI
+   - Chatgpt
    - Perplexity AI
 
 3. **Design Prompt Structures**
@@ -53,7 +53,7 @@ User experience
 
 ## AI Used
 
-- Deepseek
+- Chatgpt
 - Perplexity 
 
 ## Prompts
@@ -132,405 +132,554 @@ Conclusion
 
 ## Output
 
-### Basic Prompt
+## Basic Prompt
 
-**Deepseek:**
-```
-Machine Learning (ML) in simple words: It's a way of teaching computers to learn from data and improve on their own, instead of being programmed with exact instructions for every task. Think of it as showing a computer many examples so it can spot patterns and make decisions.
+**Chatgpt:**
+
+Machine Learning (ML)
+1. Meaning of Machine Learning
+Machine Learning is a branch of Artificial Intelligence (AI) that allows computers to learn from data and make decisions or predictions without being explicitly programmed for every task.
+
+In simple words, Machine Learning teaches computers to learn from past examples and improve their performance through experience.
+
+Example: An email system learns to identify spam emails by studying previous spam and normal emails.
+2. How Machine Learning Works
+Machine Learning generally works in four steps:
+1. Collect Data
+
+Gather information such as images, numbers or text.
+2. Train the Model
+
+The computer studies the data and learns patterns.
+3. Test the Model
+
+Check how accurately the model works.
+4. Make Predictions
+
+Use what it learned to predict new results.
+3. Three Main Types of Machine Learning
+A. Supervised Learning
+- The computer learns using labelled data (data with correct answers).
+- It compares its predictions with the correct answers and improves.
+- Example: Predicting house prices or identifying spam emails.
+kaggle.com
+<img width="1028" height="603" alt="image" src="https://github.com/user-attachments/assets/11737bab-794d-423b-be40-a6315561af84" />
+
+B. Unsupervised Learning
+- The computer learns using unlabelled data (data without correct answers).
+- It finds hidden patterns and groups similar data together.
+- Example: Grouping customers based on their shopping habits.
+medium.com
+<img width="1245" height="826" alt="image" src="https://github.com/user-attachments/assets/c2b1b57b-b9af-4018-9b71-267124215360" />
+
+C. Reinforcement Learning
+- The computer learns through trial and error.
+- It receives rewards for correct actions and penalties for wrong actions.
+- Its goal is to maximize rewards.
+- Example: Training a robot to walk or teaching a computer to play games.
+dzone.com
+<img width="1346" height="747" alt="image" src="https://github.com/user-attachments/assets/5ac04bc1-dacd-4331-a10f-a5bdb462c4bd" />
+
+4. Comparison of Three Types
+Type	Learning method	Example
+Supervised	Labelled data	Spam detection
+Unsupervised	Unlabelled data	Customer grouping
+Reinforcement	Rewards and penalties	Game playing
+5. Conclusion
+Machine Learning helps computers learn from data and make intelligent decisions. Its three main types are supervised, unsupervised and reinforcement learning. It is widely used in healthcare, education, banking, robotics and recommendation systems.
+
+Easy way to remember:
+- Supervised = Learning with answers.
+- Unsupervised = Learning without answers.
+- Reinforcement = Learning through rewards and penalties.
+
+**Perplexity:**
+
+Machine Learning (ML) is a way of teaching computers to learn from data and examples, instead of programming them with exact step-by-step rules. Just like a child learns by seeing and practicing, a machine learns patterns from data and uses them to make predictions or decisions 
+.
+<img width="1336" height="717" alt="image" src="https://github.com/user-attachments/assets/5770e6ce-a90c-46a4-8dea-dd610140b990" />
+
+How It Works
+The process is simple in principle: you feed the computer lots of data (like photos, numbers, or past records), an algorithm finds patterns in that data, and the result is a "model" that can make predictions on new, unseen data. For example, show a model thousands of spam and non-spam emails, and it learns to flag future spam on its own 
+.
+<img width="1262" height="656" alt="image" src="https://github.com/user-attachments/assets/3a2c9930-aa42-49fa-a40f-3df37e9f5fb7" />
+
+The Three Main Types
+Type	How it learns	Simple example
+Supervised	Learns from labeled data (data with correct answers attached)	Predicting house prices from past sales, or spam detection 
+Unsupervised	Finds hidden patterns in unlabeled data (no answers given)	Grouping customers with similar shopping habits 
+Reinforcement	Learns by trial and error, using rewards and penalties	A game-playing AI or a robot learning to navigate a maze 
+Supervised Learning
+The model is trained on examples that already include the "right answer" — like studying with an answer key. It then predicts outcomes for new data, such as whether a customer will cancel a subscription 
+.
+
+Unsupervised Learning
+Here there is no answer key. The model explores raw data on its own and discovers structures or groupings — for instance, automatically segmenting customers into clusters based on behavior 
+.
+
+Reinforcement Learning
+An "agent" interacts with an environment, tries actions, and gets rewards for good ones and penalties for bad ones. Over time, it figures out the best strategy — this is how AI learned to master games like chess and Go 
+.
+
+In short: supervised learning predicts with labeled examples, unsupervised learning discovers patterns without labels, and reinforcement learning improves through rewards — three different ways machines "learn" from experience 
+.
+
+
+## Role Prompt
+
+**Chatgpt:**
+
+How to Become a Machine Learning Engineer
+A Machine Learning Engineer is someone who develops systems that help computers learn from data and make predictions without being explicitly programmed for every task.
+
+For example:
+- Netflix recommending movies.
+- Gmail detecting spam emails.
+- Face recognition in mobile phones.
+- AI predicting house prices.
+1. Skills Required
+<img width="1322" height="836" alt="image" src="https://github.com/user-attachments/assets/923aa604-8323-48bf-8b79-d1b1388a1887" />
+
+writingtestys.hashnode.dev
+A Machine Learning Engineer needs these five important skills:
+1. Programming: Learn Python and basic Java.
+2. Mathematics: Learn statistics, probability and linear algebra.
+3. Machine Learning: Understand algorithms and how models learn.
+4. Deep Learning: Learn neural networks and computer vision.
+5. Problem-solving: Learn to analyse problems and find solutions.
+2. Programming Languages
+Python – Main language used in Machine Learning.
+Most important
+SQL – Used to store and retrieve data.
+Java – Useful for programming and problem-solving.
+3. Tools Used in Machine Learning
+<img width="1540" height="841" alt="image" src="https://github.com/user-attachments/assets/d7b259e5-b3e1-4508-abd0-cb9cb85e14b5" />
+
+mycodingdays.com
+Tool	Purpose
+Jupyter Notebook	Write and run Python code
+NumPy	Mathematical calculations
+Pandas	Handle and analyse data
+Scikit-learn	Build ML models
+TensorFlow / PyTorch	Build deep learning models
+GitHub	Store and share projects
+4. Projects to Build
+Projects help students gain practical experience.
+1. House Price Prediction
+
+Predict house prices using Machine Learning.
+Beginner
+2. Spam Email Detection
+
+Identify whether an email is spam or genuine.
+Intermediate
+3. Handwritten Digit Recognition
+
+Recognize handwritten numbers using Deep Learning.
+Advanced
+5. Learning Path for a Third-Year Engineering Student
+Follow this simple step-by-step roadmap:
+programiz.pro
+Stage	What to learn
+Step 1	Python programming
+Step 2	Mathematics and Statistics
+Step 3	NumPy, Pandas and SQL
+Step 4	Machine Learning algorithms
+Step 5	Deep Learning and Neural Networks
+Step 6	Build projects and upload to GitHub
+Step 7	Apply for internships
+<img width="1517" height="840" alt="image" src="https://github.com/user-attachments/assets/09a6f458-764e-4d73-9c2e-24aef39cc592" />
+
+6. Career Preparation
+Before completing your engineering degree, try to achieve:
+- Good Python programming skills.
+- Knowledge of important ML algorithms.
+- Basic knowledge of Deep Learning.
+- 3–4 practical projects.
+- A GitHub portfolio.
+- At least one internship if possible.
+7. Conclusion
+Becoming a Machine Learning Engineer requires programming knowledge, mathematical skills, practical experience and problem-solving ability.
+
+Start with Python, learn Machine Learning step by step, and build projects regularly. Consistent practice will help you develop the skills needed for a successful career in AI and Machine Learning.
+
+
+**Perplexity:**
+
+Great question — and the good news is that third year is the perfect time to start. As your AI/ML career mentor, here's a complete, practical guide to becoming a Machine Learning Engineer (MLE).
+
+Core Skills You Need
+<img width="475" height="852" alt="image" src="https://github.com/user-attachments/assets/50510dbe-8d81-4806-9714-3766c8e3f9f4" />
+
+An ML Engineer sits at the intersection of three areas: mathematics, programming, and engineering discipline 
+.
+
+Mathematics: Linear algebra, probability, statistics, and basic calculus — this is the "grammar" of ML algorithms 
+.
+
+Programming & software engineering: Clean code, data structures, APIs, testing, and version control (Git). This is what separates an ML engineer from an analyst 
+.
+
+Data handling: Data preprocessing, feature engineering, and working with large datasets 
+.
+
+Model building & evaluation: Choosing metrics, spotting overfitting and data leakage, and knowing when a simple model beats a complex one 
+.
+
+Deployment & MLOps: Serving models via APIs, monitoring them in production, and CI/CD for models — the skill most students skip but employers demand 
+.
+
+Soft skills: Communicating results clearly and responsible/AI-ethics awareness, now considered a required skill 
+.
+
+Programming Languages & Tools
+Category	Tools to learn
+Language	Python (the non-negotiable core); SQL for data; optionally C++ for performance roles 
+Data libraries	NumPy, pandas, Matplotlib/Seaborn 
+ML frameworks	Scikit-learn (classical ML), PyTorch (now the default in ~42% of job postings), TensorFlow/Keras, XGBoost 
+Deployment	FastAPI/Flask, Docker, cloud platforms (AWS SageMaker, Azure ML, Google Vertex AI) 
+MLOps	MLflow or Weights & Biases for experiment tracking, CI/CD pipelines, model monitoring 
+Version control	Git + GitHub 
+Projects That Get You Hired
+Recruiters care about end-to-end projects — not just notebooks, but models that are deployed and usable 
+.
+
+Beginner: House price prediction or Titanic survival classifier with scikit-learn (learn the full pipeline: clean → train → evaluate).
+
+Intermediate: A recommendation system or customer-churn predictor using real data from Kaggle, with proper evaluation metrics.
+
+Advanced (portfolio centerpiece): An end-to-end deployed app — e.g., an image classifier or sentiment analyzer served through a FastAPI, containerized with Docker, and hosted on a cloud platform with monitoring 
+.
+
+Bonus (2026 edge): Fine-tune a small language model or build a RAG (retrieval-augmented generation) chatbot — LLM experience is now a major differentiator 
+.
+
+Publish everything on GitHub with clear READMEs, and write short blog posts explaining your approach — this "proof of work" matters more than certificates 
+.
+
+Suggested Learning Path for a Third-Year Student
+A 6-month AI engineer roadmap diagram outlining learning phases from foundations to project and job preparation. 
+Here's a semester-by-semester plan assuming you have ~12 months before placements:
+
+Months 1–2: Foundations
+
+Strengthen Python (beyond coursework) and learn Git, SQL, and basic data handling with pandas 
+.
+
+Refresh the math: linear algebra, probability, statistics (Khan Academy or 3Blue1Brown are great free resources) 
+.
+
+Months 3–4: Core Machine Learning
+
+Complete a structured course (Andrew Ng's ML Specialization or similar) 
+.
+
+Learn scikit-learn; build 2 beginner projects and understand algorithms deeply rather than memorizing them 
+.
+
+Months 5–6: Deep Learning + First Advanced Project
+
+Learn PyTorch and neural network basics; fine-tune a pretrained model 
+.
+
+Start your portfolio centerpiece project (deployed end-to-end app) 
+.
+
+Months 7–8: Deployment & MLOps
+
+Learn FastAPI, Docker, and one cloud platform; deploy your project publicly 
+.
+
+Add experiment tracking and monitoring to show engineering maturity 
+.
+
+Months 9–12: Internship & Placement Prep
+
+Apply for internships aggressively — real industry experience is the fastest accelerator 
+.
+
+Practice ML interview questions (ML theory, coding, and system design basics) and polish your resume around projects, not coursework 
+.
+
+Key Milestones to Track
+✅ 3–4 solid GitHub projects (at least one deployed)
+
+✅ One internship or open-source contribution before final year
+
+✅ Comfort with PyTorch + one cloud platform
+
+✅ Ability to explain every project's trade-offs in an interview
+
+The single biggest mistake students make is collecting certificates without building anything. Follow the "learn → build → deploy → repeat" loop, and by the time campus placements arrive, you'll have proof of skill that most peers won't 
+.
+
+Would you like me to suggest specific free courses and a week-by-week study schedule for the first two months?
+
+
+## Context Prompt
+
+**Chatgpt:**
+
+Role of Machine Learning in Early Disease Detection
+1. Introduction
+Machine Learning (ML) is a branch of Artificial Intelligence that helps computers learn from medical data and identify patterns.
+
+In healthcare, Machine Learning helps doctors detect diseases at an early stage by analysing medical images, patient reports, symptoms and health records.
+
+Example: ML can help identify signs of cancer in X-rays or predict the risk of diabetes before serious symptoms develop.
+2. How Machine Learning Helps Detect Diseases Early
+Machine Learning works by studying large amounts of medical data and identifying patterns that may indicate a disease.
+<img width="1203" height="841" alt="image" src="https://github.com/user-attachments/assets/86251c95-2f2e-423a-9d7f-734a4a4a563e" />
+
+biorender.com
+
+
+Steps involved:
+1. Data Collection: Collect patient information, medical reports, X-rays and MRI scans.
+2. Data Analysis: ML algorithms study the information and identify unusual patterns.
+3. Disease Prediction: The system identifies possible signs of diseases.
+4. Doctor's Review: Doctors examine the results and decide the next steps.
+5. Early Treatment: Patients can receive treatment earlier when a disease is detected.
+3. Real-World Examples of Machine Learning in Healthcare
+
+1. Breast Cancer Detection
+
+ML analyses mammogram images and identifies suspicious areas that may indicate early breast cancer. A 2020 study published in Nature showed that an AI system reduced false-positive and false-negative results in breast cancer screening. 
+DOI
+
+2. Diabetic Eye Disease Detection
+
+The IDx-DR system uses retinal images to detect diabetic retinopathy. It received FDA clearance in 2018 and helps identify patients who need further eye care. 
+FDA Access Data+1
+
+3. Tuberculosis (TB) Detection in India
+
+India's ICMR-developed DeepCXR tool analyses chest X-rays and identifies abnormalities that may indicate TB and other lung diseases. It supports early screening, followed by medical expert review. 
+ICMR+1
+
+4. How Machine Learning Improves Healthcare Services
+<img width="1256" height="832" alt="image" src="https://github.com/user-attachments/assets/84c3151b-c35d-4b77-a221-ac58fee6d552" />
+
+tomorrowbigideas.com
+
+1. Early Diagnosis: Helps identify diseases before they become serious.
+2. Faster Results: Analyses medical images and reports quickly.
+3. Better Accuracy: Helps doctors notice patterns that may be difficult to identify.
+4. Reduced Workload: Assists doctors in analysing large amounts of patient data.
+5. Better Treatment: Helps doctors make informed treatment decisions.
+6. Remote Healthcare: Supports screening in rural areas where specialists may be limited.
+
+5. Conclusion
+Machine Learning plays an important role in modern healthcare. It helps doctors detect diseases early, analyse medical images, predict health risks and provide better treatment. It can save time, improve patient care and support healthcare services, especially in rural areas.
+
+Remember: Machine Learning does not completely replace doctors. It acts as an assistant that helps doctors make better and faster decisions.
+
+Simple flow to remember:
+Patient Medical Data
+
+Machine Learning Analysis
+
+Early Disease Detection
+
+Doctor's Decision and Treatment
+
+
+This is a simplified explanation suitable for an AI/ML assignment or seminar.
+
+
+**Perplexity:**
+
+Machine Learning helps doctors detect diseases early by finding subtle patterns in medical data — scans, lab results, and health records — that humans might miss, and by flagging high-risk patients before symptoms become serious. It acts as a powerful "second pair of eyes" that supports, rather than replaces, a doctor's judgment 
+.
+
+How ML Detects Diseases Early
+A flowchart illustrating a machine learning process for healthcare disease prediction, starting from patient data and health records through preprocessing, feature extraction, model methods, and evaluation. 
+The process works in a few simple steps
+<img width="962" height="815" alt="image" src="https://github.com/user-attachments/assets/b76d5205-78a4-47cf-8e9f-bdefe82d1534" />
+
+:
+
+Training on historical data: ML models are trained on millions of past medical images (X-rays, MRIs, CT scans) and patient records that already have known outcomes.
+
+Pattern recognition: When a new patient's scan or data arrives, the model compares it against learned patterns to spot anomalies — like tiny tumors, lesions, or irregular heart rhythms — often before they're visible to the human eye 
+.
+
+Risk prediction: By analyzing electronic health records (EHRs), algorithms stratify patients into risk tiers, predicting who is likely to develop conditions like diabetes, sepsis, or heart failure 
+.
+
+Doctor review: Flagged cases are prioritized for the doctor, who makes the final diagnosis and treatment decision 
+.
+
+Real-World Examples
+Breast cancer screening: AI tools scan mammograms and flag suspicious lesions for immediate radiologist review, detecting early-stage breast cancer earlier than traditional screening. An NYU system trained on over 5 million breast ultrasound images even outperformed radiologists in detecting breast cancer 
+.
+
+Diabetic retinopathy: Google Health and Verily developed a deep learning system that analyzes retinal images to detect signs of eye disease in diabetic patients — enabling treatment before vision loss occurs 
+.
+
+Sepsis prediction: Duke University's SepsisWatch uses EHR data to identify patients at risk of sepsis up to 36 hours before symptoms appear, giving doctors a critical head start 
+.
+
+Stroke detection: AI systems alert neurologists within minutes of spotting stroke signs on scans, where every minute of delay matters 
+.
+
+Alzheimer's disease: Australia's CapAIBL tool analyzes brain PET scans to detect Alzheimer's biomarkers, allowing earlier and more confident diagnosis 
+.
+
+Lung disease: AI models identify lung diseases from chest X-rays at scale, and one model distinguished COVID-19 from CT scans in just 20 seconds with over 90% accuracy 
+.
+
+How It Improves Healthcare Services
+<img width="882" height="822" alt="image" src="https://github.com/user-attachments/assets/f43050b3-f271-48e4-b6f1-79a732c49960" />
+
+A two-part workflow diagram illustrating AI medical imaging integration with PACS and reporting systems. 
+Earlier treatment, better outcomes: Early detection of cancers and chronic diseases directly improves survival rates, since treatment is most effective in early stages 
+.
+
+Fewer missed diagnoses: ML spots the smallest abnormalities — lesions, micro-tumors — reducing human oversight and misdiagnosis rates 
+.
+
+Faster diagnosis: Automated image analysis cuts diagnostic time dramatically, easing the burden on overworked radiologists and shortening patient wait times 
+.
+
+Personalized care: By combining imaging with clinical data, AI helps doctors design customized, precise treatment plans for individual patients 
+.
+
+Lower costs and wider access: AI screening tools can bring diagnostic capability to hospitals and clinics that lack specialist radiologists, reducing costs and expanding access to quality care 
+.
+
+The key takeaway: ML doesn't replace doctors — it amplifies their abilities, catching diseases earlier, prioritizing urgent cases, and freeing up doctors' time for actual patient care 
+
+
+## Constraint Prompt
+
+**Chatgpt:**
+
+AI-Based Disease Prediction System
+An AI-based disease prediction system uses Machine Learning to identify possible diseases at an early stage. Its main purpose is to help doctors detect health problems and provide timely treatment.
 
 How it works:
+1. Data Collection: Collects patient data such as age, symptoms, blood pressure, blood sugar levels and medical reports.
+2. Data Analysis: Machine Learning studies the collected data and identifies patterns.
+3. Disease Prediction: The system compares patterns with previous medical data and predicts possible diseases.
+4. Doctor's Review: Doctors check the prediction and decide the treatment.
+premierscience.com
+<img width="983" height="847" alt="image" src="https://github.com/user-attachments/assets/603e305a-6604-4a4a-8773-8f803948a44a" />
 
-Collect data – gather examples (e.g., pictures, numbers, text).
+Advantages:
+- Helps detect diseases early.
+- Saves time and supports faster diagnosis.
+- Helps doctors make better decisions.
+Real-World Applications:
+- Diabetes prediction.
+- Heart disease prediction.
+Limitation: Predictions may be incorrect if the medical data is incomplete or inaccurate.
 
-Train a model – the computer finds patterns in the data.
+Conclusion: AI-based disease prediction systems support doctors in providing faster and better healthcare services. They assist doctors but do not replace them.
 
-Test and improve – check how well it learned, then refine it.
-
-Predict or act – use the trained model on new, unseen data.
-
-The three main types:
-
-Supervised learning – Learning with labeled examples. The data comes with the "right answers" (e.g., photos tagged "cat" or "dog"), and the model learns to predict the label for new inputs. Like studying with an answer key.
-
-Unsupervised learning – Learning without labels. The model looks for hidden patterns or groups in data on its own (e.g., grouping customers with similar buying habits). Like sorting a pile of unsorted photos by similarity.
-
-Reinforcement learning – Learning by trial and error. An agent takes actions and gets rewards or penalties, gradually learning the best strategy (e.g., a game-playing AI). Like training a pet with treats.
-
-In short: ML lets computers learn from experience — with answers (supervised), without answers (unsupervised), or through rewards (reinforcement).
-```
-**Perplexity:**
-```
-Machine learning (ML) is a part of artificial intelligence where computers learn patterns from data instead of being told every rule by a programmer. With more and better data, the system can improve its predictions or decisions.
-
-How it works
-Collect data — for example, emails, photos, sales records, or game moves.
-
-Train a model — an algorithm studies the data to find useful patterns.
-
-Make predictions — the trained model applies what it learned to new, unseen data.
-
-Improve with feedback — errors or rewards help the model adjust and become more accurate.
-
-Three main types
-Type	What it learns from	Simple example
-Type	What it learns from	Simple example
-Supervised learning	Data with correct answers, called labels	Given many photos labeled “cat” or “dog,” it learns to identify new photos. 
-Unsupervised learning	Data without labels	It groups customers with similar shopping habits, without being told the groups in advance. 
-Reinforcement learning	Trial, error, rewards, and penalties	A game-playing AI gets a reward for winning and learns better moves over time. 
-In one line
-Supervised: “Here are examples and answers—learn the pattern.”
-
-Unsupervised: “Here is data—find hidden patterns yourself.”
-
-Reinforcement: “Try actions, learn from rewards and mistakes.”
-
-A simple way to remember it: supervised learning is like studying with an answer key, unsupervised learning is like sorting items without instructions, and reinforcement learning is like learning to ride a bicycle through practice and feedback.
-
-
-```
-
-### Role Prompt
-
-**Deepseek:**
-```
-Alright, let's cut through the noise. You're a third-year student, which means you're at the perfect inflection point: you have enough time to build a solid foundation without the panic of graduating tomorrow. The biggest mistake I see students make is collecting certificates instead of building things. In 2026, employers are looking for engineers who can ship, not just people who can train a model in a notebook .
-
-Here is your blueprint.
-
-🛠️ The Non-Negotiable Skills & Tools
-Don't try to learn everything. Focus your energy on what actually shows up in job postings and interview loops.
-
-1. Programming & Foundations
-
-Python is king: It appears in the majority of ML job postings . You need to be comfortable writing clean, modular code, not just scripts.
-
-The Math: You don't need a PhD, but you must understand linear algebra (matrices), probability, and the intuition behind gradients (how models learn) .
-
-DSA & SQL: Here's the hard truth: the first interview round is often a coding screen that looks like a software engineering interview. You need LeetCode-style problem-solving skills (aim for Medium comfort) and SQL to pull your own data .
-
-2. The Core Stack
-
-Classical ML (scikit-learn): Master this first. If you can't build, evaluate, and debug a Random Forest or Logistic Regression, deep learning won't save you .
-
-Deep Learning (PyTorch): PyTorch is now the dominant framework in job listings (around 40-45%) . Learn tensors, autograd, and how to build a simple neural network.
-
-Modern AI (Hugging Face & RAG): You don't need to train LLMs from scratch. You need to know how to use them. Learn to implement Retrieval-Augmented Generation (RAG) using LangChain and vector databases to build applications that can answer questions based on custom documents .
-
-3. Production & MLOps (The Differentiator)
-
-Deployment: A model stuck in a Jupyter Notebook is useless. Learn FastAPI to wrap your model in an API and Docker to containerize it .
-
-Monitoring: Job postings increasingly ask for observability—tracking when a model's accuracy drops in the real world (data drift). Familiarize yourself with tools like MLflow or Evidently .
-
-🗺️ Your 3rd-Year Learning Path
-Since you are in your third year, you are entering the "Deep Learning & Specialization" phase . Here is a semester-by-semester breakdown.
-
-Timeline	Focus Area	Key Action (Build This)
-Months 1-2	Solidify Core & DSA	Stop watching tutorials. Solve 2-3 LeetCode problems daily. Build one solid scikit-learn project (e.g., Credit Card Fraud Detection) and document your feature engineering choices on GitHub .
-Months 3-4	Deep Learning & PyTorch	Implement a CNN for image classification (e.g., MNIST or a custom dataset) in PyTorch from scratch. Then, re-implement it using transfer learning to see the difference .
-Months 5-6	The "Modern" Project	Build a RAG Application. Take your class notes or a PDF corpus, chunk them, embed them, store them in ChromaDB, and query them with an LLM. This is the single most impressive project for a 2026 intern candidate .
-Months 7-8	Ship It (MLOps)	Take your best project, wrap it in FastAPI, put it in a Docker container, and deploy it to a free cloud tier (Render/AWS). Write a clear README with a GIF demo. This proves you understand the gap between training and serving .
-💡 Mentor Advice for Internship Season
-Skip the expensive certificates: The data shows very few job postings mention specific ML certificates. Instead, use that money/time to build the RAG project or contribute to open source .
-
-Your GitHub is your resume: Recruiters spend seconds scanning. Pin your 3 best projects. Each repository should have a clean README, an architecture diagram, and clear setup instructions. If I can't clone and run it, I assume it doesn't work .
-
-Target product companies and startups: In India, product companies and AI startups pay significantly more for freshers (₹10-15 LPA) compared to IT services (₹6-10 LPA) because they value the engineering/deployment skills you are building .
-
-You have the time to do this right. Focus on depth over breadth—one solid deployed project beats ten half-finished notebooks. Good luck.
-```
 
 **Perplexity:**
-```
-As a mentor: become an ML Engineer, not merely someone who trains models in notebooks. Your goal is to build reliable, deployed systems that collect data, train or use models, serve predictions, and keep working in production. Strong Python/SQL, ML pipelines, deployment, and monitoring are central to the role.
 
-Skills to build
-Area	What to learn	Why it matters
-Programming	Python, Git/GitHub, clean code, testing, data structures	ML engineering is software engineering plus ML. 
-Data	SQL, pandas, data cleaning, feature engineering, basic ETL	Models are only as good as the data pipelines feeding them. 
-Math	Linear algebra, probability, statistics, basic calculus	Needed to understand models, uncertainty, and evaluation—not to memorize proofs. 
-Classical ML	Regression, classification, clustering, model evaluation, cross-validation, bias-variance	Forms the foundation before deep learning. 
-Deep learning	Neural networks, CNNs, RNNs/transformers, PyTorch or TensorFlow	Needed for vision, NLP, and modern generative-AI work. 
-MLOps	Docker, REST APIs, CI/CD, cloud basics, experiment tracking, monitoring	Turns a notebook experiment into a usable product. 
-AI product skills	Prompt engineering, retrieval-augmented generation (RAG), LLM APIs, responsible AI	Increasingly valuable for building practical generative-AI applications. 
-Languages and tools
-Primary language: Python—for ML, data processing, APIs, and automation.
+An AI-based disease prediction system helps doctors identify diseases early, before symptoms become serious. It uses patient data such as medical images (X-rays, scans), lab test results, health records, age, and symptoms.
 
-Supporting language: SQL—for querying and preparing data; it is explicitly considered a baseline skill for ML engineering.
+The system works through Machine Learning: it first learns patterns from thousands of past patient records with known outcomes. When a new patient's data is given, the trained model compares it with these learned patterns and predicts the chance of a disease. The doctor then confirms the result.
 
-Core libraries: NumPy, pandas, scikit-learn, Matplotlib/Seaborn.
+Advantages: (1) It detects diseases at an early stage, improving treatment success. (2) It saves doctors' time by quickly analyzing large amounts of data.
 
-Deep-learning frameworks: Learn PyTorch first; TensorFlow is still useful in many production settings.
+Real-world applications: Predicting diabetes and heart disease risk from patient records, and detecting breast cancer from mammogram scans.
 
-Engineering tools: Git, Jupyter, VS Code, Docker, FastAPI or Flask, MLflow or Weights & Biases.
+Limitation: The system depends on the quality of training data — incomplete or biased data can lead to wrong predictions.
 
-Cloud/data tools: Start with one cloud—AWS, Google Cloud, or Azure—and learn data storage, model deployment, and monitoring. ML engineers are expected to work with data platforms, pipelines, deployment, and monitoring.
 
-Projects that matter
-Build 3–5 end-to-end projects and put them on GitHub with clear READMEs, not just notebooks.
+## Output Format Prompt
 
-House-price or student-performance predictor — clean tabular data, train models, compare metrics, deploy a simple prediction API.
+**Chatgpt:**
 
-Spam or sentiment classifier — text preprocessing, supervised learning, evaluation, and a web interface.
-
-Customer segmentation — unsupervised learning with clustering and a dashboard or report.
-
-Image classifier — train a CNN or fine-tune a pretrained model; deploy it behind an API.
-
-LLM-powered study assistant with RAG — answer questions from your college notes/PDFs, with citations and guardrails.
-
-ML pipeline project — automate data ingestion, training, evaluation, deployment, and monitoring; this demonstrates real ML-engineering ability.
-
-For each project, include: problem statement, dataset, preprocessing steps, model choice, evaluation metrics, deployment link or screenshots, limitations, and future improvements.
-
-Suggested third-year path
-Months 1–2: Foundations
-Strengthen Python: functions, OOP, files, virtual environments, Git.
-
-Learn SQL and practice with a real database.
-
-Refresh linear algebra, probability, statistics, and basic calculus as needed.
-
-Learn pandas, NumPy, and data visualization.
-
-Months 3–4: Core machine learning
-Study supervised and unsupervised learning.
-
-Practice regression, classification, clustering, feature engineering, train/test splits, cross-validation, precision/recall, ROC-AUC, and confusion matrices.
-
-Complete one structured ML course and build your first two projects.
-
-Months 5–6: Deep learning and specialization
-Learn neural networks and PyTorch.
-
-Choose one focus area: computer vision, NLP/LLMs, recommender systems, time series, or tabular ML.
-
-Build one substantial project in that area.
-
-Months 7–8: Engineering and deployment
-Learn Docker, FastAPI, cloud deployment, and experiment tracking.
-
-Convert one earlier project into an API or web app.
-
-Add monitoring, version control, automated tests, and a simple CI/CD workflow.
-
-Deploy at least one project publicly or on a cloud platform.
-
-Months 9–12: Portfolio and placements
-Build one capstone project that solves a real campus, local-business, healthcare, finance, or education problem.
-
-Polish GitHub, LinkedIn, and a one-page resume.
-
-Practice DSA and SQL for interviews, explain your projects clearly, and prepare to discuss trade-offs, metrics, data quality, and failure cases.
-
-Apply for ML/AI internships, data-science internships, software roles with ML exposure, research assistant roles, and open-source contributions.
-
-Mentor advice
-Do not chase every new AI tool. Master Python, SQL, ML fundamentals, and deployment first.
-
-Favor deployed projects over certificates. A working API, clean repository, and monitoring dashboard communicate more ability than a long list of courses.
-
-Learn math alongside projects. Apply statistics and linear algebra when you encounter them in model evaluation or neural networks.
-
-Document decisions. Recruiters value engineers who can explain why they chose a model, how they evaluated it, and what could fail in production.
-
-Build consistently. One small project or learning milestone every week is better than an ambitious plan you never finish.
-
-By the end of third year, aim to have: solid Python and SQL, 3–5 GitHub projects, one deployed ML application, one deep-learning or LLM project, and a clear story about an end-to-end ML system you built. That combination aligns closely with what employers and cloud ML-engineering paths expect.
-```
-
-### Context Prompt
-
-**Deepseek:**
-```
-Machine learning helps doctors detect diseases earlier mainly by acting as a tireless second pair of eyes and a pattern-finding engine. It analyzes medical images, scans, and patient data to flag subtle abnormalities that might be easy to miss, often before symptoms appear or before a human reviewer would notice them.
-
-How ML Enables Early Detection
-The core idea is opportunistic screening: ML models can uncover signs of disease in routine tests that were ordered for something else entirely. For example, a chest X-ray ordered for a cough might contain early signs of lung cancer, or a CT scan for abdominal pain might reveal heart or kidney issues.
-
-Real-world examples show this working in practice:
-
-Lung cancer on routine chest X-rays: An AI tool called qXR (Qure.ai) flagged high-risk lung nodules on chest X-rays in India. In one case series, a 35-year-old asymptomatic man attending an annual health check was flagged by AI; follow-up confirmed early-stage lung cancer, and he underwent curative surgery. In another case, a 65-year-old woman seeking smoking cessation therapy had an incidental nodule flagged by AI, leading to an early diagnosis . A larger real-world study from Kerala processed over 30,000 chest X-rays with AI; among patients flagged high-risk, several were diagnosed with lung cancer, including one at Stage IA3 (very early) .
-
-Unseen patterns in CT scans: Researchers at Penn Medicine developed an AI model called Percival that scans CT images for hidden signals. It reliably flagged conditions like pancreatic cancer, cirrhosis, and bacterial pneumonia—often more reliably than existing tools—by finding traces of disease that were not the original reason for the scan .
-
-Heart weakness from routine ECGs: A meta-analysis of randomized trials found that AI applied to standard electrocardiograms (ECGs) significantly improved detection of low ejection fraction (a sign of heart weakness) compared to usual care, catching a treatable condition that often goes undiagnosed in early stages .
-
-How This Improves Healthcare Services
-Beyond spotting individual cases, ML changes how healthcare systems work in several practical ways:
-
-Faster triage in emergencies: For conditions like stroke or pulmonary embolism, AI can analyze images the moment they are taken and alert the care team immediately, saving critical time when every minute affects outcomes .
-
-More consistent tracking over time: AI automatically measures and compares nodules across scans, reducing human variation in measurements and making follow-up care more reliable .
-
-Reducing missed diagnoses at scale: In hospitals with heavy imaging workloads or limited radiologist availability, AI provides a safety net that reviews every scan, not just the ones that seem urgent .
-
-Supporting personalized treatment decisions: AI can analyze large amounts of patient data—scans, genetic profiles, history—to help match the right treatment to the right patient, such as identifying which epilepsy patients might benefit most from surgery .
-
-The common thread is earlier intervention: catching disease at a stage when treatment is more effective, less invasive, and more likely to be curative. As one Penn Medicine researcher put it, the goal is a future where medical imaging becomes a foundation for "more personalized and proactive healthcare" .
-```
-
-**Perplexity:**
-```
-Machine learning helps doctors detect diseases earlier by finding subtle patterns in medical images, lab results, symptoms, and health records that may be easy for humans to miss. It acts as a decision-support tool: it flags possible risks or abnormalities, while the doctor makes the final clinical decision.
-
-How it detects disease early
-Learn from past cases — A model is trained on many examples, such as X-rays labeled “normal” or “pneumonia,” retinal images labeled for diabetic eye disease, or patient records linked to later health outcomes.
-
-Recognize patterns — It learns relationships between features, such as tiny changes in an image, abnormal vital signs, blood-test values, age, and medical history.
-
-Assess a new patient — When given new data, the model estimates the likelihood of a condition or highlights areas that need a doctor’s attention.
-
-Prioritize urgent cases — In hospitals, AI can alert clinicians earlier so they can review high-risk patients sooner.
-
-For example, a model may notice small changes in a chest X-ray or a retinal photograph before symptoms become obvious. This does not replace the doctor; it helps them examine, diagnose, and treat earlier.
-
-Real-world examples
-Use case	How ML helps	Example
-Diabetic retinopathy	Analyzes retinal photographs to detect eye damage caused by diabetes, enabling earlier referral and treatment	The FDA lists AI systems that detect diabetic retinopathy from retinal images; IDx-DR can determine whether a patient needs referral to an eye specialist. 
-Cancer screening	Reviews CT, mammography, pathology, or ultrasound images for suspicious lesions and helps clinicians prioritize cases	FDA-approved software can detect and track lung nodules on low-dose CT scans and estimate malignancy risk; deep-learning systems also support polyp detection during colonoscopy. 
-Stroke response	Scans brain CT images for signs of a major blockage and alerts specialists quickly	ContaCT analyzes CT images for stroke indicators and can text a specialist when it identifies a suspected large-vessel blockage. 
-Sepsis prediction	Uses vital signs, lab results, and electronic health-record data to identify patients at rising risk before severe deterioration	One model identifies emergency-department patients who may be at increased risk of developing sepsis based on vital signs and test results. 
-Infectious diseases	Analyzes blood smears or microscope images to identify parasites or bacteria	A CNN-based malaria-detection system achieved 91.1% sensitivity and 75.6% specificity in detecting malaria parasites in blood smears, comparable with experienced microscopists. 
-Skin cancer	Supports earlier assessment of suspicious skin lesions from images	The FDA describes an imaging system that uses algorithms to provide diagnostic information for skin cancer. 
-How it improves healthcare
-Earlier treatment: Detecting disease before it advances can allow simpler treatment, fewer complications, and better outcomes.
-
-Faster triage: AI can prioritize urgent scans or patients, helping clinicians respond quickly in busy hospitals.
-
-Wider access: Automated screening tools can bring specialist-level checks to primary-care clinics and underserved areas; diabetic-retinopathy AI is a prominent example.
-
-More consistent review: Models can provide a consistent second check, reducing the chance that a subtle abnormality is overlooked.
-
-Better use of clinician time: By handling initial screening or highlighting likely concerns, AI lets doctors spend more time on complex decisions and patient communication.
-
-Personalized prevention: By combining medical history, test results, and risk factors, ML can identify patients who may benefit from preventive care or closer monitoring.
-
-Important limits
-AI must be safe, fair, and carefully validated before clinical use. Poor-quality or unrepresentative training data can lead to errors or unequal performance across patient groups, so doctors, regulators, and hospitals must monitor accuracy, bias, privacy, and real-world performance. The FDA specifically regulates AI-enabled medical devices and notes their expanding role in earlier detection, diagnosis, and personalized care.
-
-In short, machine learning gives doctors an early-warning system: it scans large amounts of health data, highlights possible disease signals, and helps clinicians act sooner—while human expertise remains essential for diagnosis and care.
-```
-
-### Constraint Prompt
-
-**Deepseek:**
-```
-An AI-based disease prediction system helps doctors find diseases early by learning from patient data. It uses data like symptoms, blood test results, age, gender, and medical history. Machine Learning models study many past patient records and learn patterns that link certain signs to specific diseases. When new patient data is entered, the model compares it with learned patterns and predicts the likely disease. Advantages: (1) early detection saves lives, and (2) faster, more accurate diagnosis reduces doctor workload. Real-world applications include predicting heart disease and detecting diabetes. Limitation: predictions are only as good as the training data, so poor or biased data can cause wrong results.
-```
-
-**Perplexity:**
-```
-An AI-based disease prediction system helps doctors find the possible risk of a disease early. It uses patient information to support, not replace, medical decisions.
-
-How it works
-The system uses data such as age, symptoms, blood test results, medical history, and sometimes X-ray or scan images.
-
-Machine Learning studies many past patient records and learns patterns linked with diseases.
-
-When new patient details are entered, the model compares them with learned patterns and gives a risk score or likely diagnosis.
-
-A doctor then checks the result before making a final decision.
-
-Advantages
-It can help detect diseases earlier and support faster diagnosis.
-
-It can help doctors manage large amounts of patient data quickly.
-
-Real-world applications
-Diabetes risk prediction using patient health records.
-
-Cancer detection from medical images such as X-rays or scans.
-
-Limitation
-If training data is incomplete or does not represent all groups of people, predictions may be inaccurate or unfair.
-
-
-```
-
-### Output Format Prompt
-
-**Deepseek:**
-```
 AI-Based Smart Traffic Management System
-
 Introduction
-An AI-based smart traffic management system uses Artificial Intelligence to control traffic signals and reduce congestion automatically. Instead of fixed timers, it studies real-time traffic conditions and adjusts signals intelligently to keep vehicles moving smoothly.
-
+An AI-Based Smart Traffic Management System uses Artificial Intelligence (AI) and Machine Learning (ML) to control and manage traffic efficiently. It uses cameras and sensors to monitor vehicles and reduce traffic congestion. The system analyses traffic conditions and automatically adjusts traffic signals based on the number of vehicles on the road.
 Key Features
-• Uses cameras and sensors to detect vehicle count and traffic density in real time.
-• Machine Learning models learn traffic patterns from past data and predict busy periods.
-• Automatically adjusts signal timing and suggests alternate routes to reduce jams.
-
-Applications
-• Smart city traffic signal control at busy intersections.
-• Emergency vehicle priority, clearing the road for ambulances and fire trucks.
-• Automatic toll and parking management based on traffic flow.
-
-Challenges
-• Requires high-quality sensors and cameras, which are costly to install and maintain.
-• Poor data or system failure can cause wrong decisions and worsen traffic.
-
-Conclusion
-AI-based smart traffic management makes roads safer and travel faster. With good data and proper maintenance, it can greatly improve urban transport for everyone.
-
-
-```
-
-**Perplexity:**
-```
-AI-Based Smart Traffic Management System
-Introduction
-An AI-Based Smart Traffic Management System uses Artificial Intelligence and Machine Learning to control road traffic intelligently. It collects live traffic data, predicts congestion, and adjusts traffic signals to improve travel time, safety, and fuel use.
-
+- Real-Time Traffic Monitoring: Uses cameras and sensors to count vehicles and monitor traffic.
+- Smart Signal Control: Automatically changes traffic signal timings based on traffic density.
+- Traffic Prediction: Uses Machine Learning to predict traffic congestion and suggest better routes.
 Working Principle
-Sensors, cameras, GPS devices, and traffic signals collect information about vehicles, pedestrians, road conditions, and delays.
+<img width="1551" height="830" alt="image" src="https://github.com/user-attachments/assets/630ed306-376d-4562-93fa-bc317630d0bf" />
 
-Machine Learning models study this data to predict traffic flow, congestion, queues, and possible incidents.
 
-The system then changes signal timings, suggests faster routes, and alerts traffic authorities in real time.
+labellerr.com
+
+
+1. Cameras and sensors collect traffic information.
+2. AI analyses the number of vehicles on each road.
+3. Machine Learning predicts traffic congestion.
+4. Traffic signals automatically adjust their timings.
+5. Vehicles can move more smoothly, reducing waiting time.
+Applications
+- Smart Cities: Helps manage traffic in busy city areas.
+- Emergency Vehicles: Gives priority to ambulances and fire engines.
+- Public Transportation: Helps buses and other public vehicles move efficiently.
+Challenges
+- High Cost: Installing cameras, sensors and smart traffic systems can be expensive.
+- Data and Technical Issues: Poor camera quality, network failures and incorrect data can affect system performance.
+Conclusion
+An AI-Based Smart Traffic Management System helps reduce traffic congestion, save travel time and improve road safety. It makes transportation smarter and more efficient by using AI and Machine Learning.
+
+
+**Perplexity:**
+
+AI-Based Smart Traffic Management System
+Introduction
+An AI-Based Smart Traffic Management System uses Artificial Intelligence to control and improve traffic flow in cities. Instead of fixed traffic light timers, the system collects live data from cameras, sensors, and GPS devices, and uses Machine Learning to make smart decisions — such as changing signal timings based on real-time traffic conditions. Its main goal is to reduce traffic jams, save travel time, and make roads safer 
+.
+<img width="512" height="406" alt="image" src="https://github.com/user-attachments/assets/2f3981bc-17bc-4165-8495-6cedb829f1ea" />
+
 
 Key Features
-Real-time traffic monitoring using cameras and sensors
+Real-time data collection: Cameras, road sensors, and connected vehicles continuously share live traffic information with the system 
+.
 
-Prediction of traffic congestion and travel delays
+Traffic prediction: Machine Learning models analyze this data to forecast congestion 15–30 minutes before it happens 
+.
 
-Automatic adjustment of traffic-signal timings
+Adaptive signal control: AI automatically adjusts traffic light timings based on current vehicle density, allowing smoother flow at busy intersections 
+.
 
-Detection of accidents, road hazards, and unusual traffic patterns
-
-Route guidance for drivers using live traffic information
+Incident detection: Computer vision quickly identifies accidents, breakdowns, or rule violations so authorities can respond fast 
+.
 
 Applications
-Smart city traffic control at busy road intersections
+Smart traffic lights: Signals that adapt to traffic density in real time, reducing waiting time at junctions 
+.
 
-Public transport management, such as giving priority to buses at signals
+Route guidance: Navigation apps suggest the shortest or fastest routes using AI-based traffic predictions 
+.
 
-Emergency vehicle routing to help ambulances and fire trucks reach destinations faster
+Emergency vehicle priority: Systems clear the path for ambulances and fire trucks by adjusting signals ahead of them 
+.
 
-Accident and congestion detection for quicker response by traffic police
-
-Advantages
-Reduces traffic jams and waiting time at signals.
-
-Improves road safety by detecting incidents and supporting faster emergency response.
-
-Helps reduce fuel use and pollution by improving traffic flow.
+Automatic rule enforcement: Cameras with AI detect speed violations and other traffic offences 
+.
 
 Challenges
-The system needs large amounts of accurate, high-quality traffic data, which may be difficult to collect.
+High cost: Installing sensors, cameras, and AI infrastructure across a city requires a large investment 
+.
 
-It requires costly infrastructure, reliable communication networks, and protection of user privacy and cybersecurity.
+Data privacy and security: Collecting huge amounts of traffic and vehicle data raises privacy concerns and cybersecurity risks 
+.
+
+Difficult conditions: Bad weather, blocked camera views, and very heavy traffic can reduce the system's accuracy 
+.
 
 Conclusion
-AI-Based Smart Traffic Management Systems make roads safer, smoother, and more efficient by learning from live traffic data. Although data quality, cost, privacy, and cybersecurity are challenges, these systems are important for building smarter and more sustainable cities.
-```
+AI-based smart traffic management systems make city travel faster, safer, and more eco-friendly by reducing congestion, fuel use, and emissions. While challenges like cost and data privacy remain, these systems are a key building block of future smart cities — and an excellent real-world example of how Machine Learning solves everyday problems 
+.
+
 
 ## Comprehensive Comparison Matrix
 
 | AI Platform | Prompt Strategy | Accuracy | Coherence | Simplicity | Speed | User Experience | Overall Score |
 |---|---|---|---|---|---|---|---|
-| Deepseek | Final User-Defined Prompt | 9.7 | 9.6 | 9.8 | 9.8 | 9.7 | 9.7 / 10 |
+| Chatgpt | Final User-Defined Prompt | 9.7 | 9.6 | 9.8 | 9.8 | 9.7 | 9.7 / 10 |
 | Perplexity | Final User-Defined Prompt | 9.5 | 9.4 | 9.7 | 9.7 | 9.5 | 9.6 / 10 |
 
 ## Detailed Comparative Analysis
@@ -539,14 +688,14 @@ AI-Based Smart Traffic Management Systems make roads safer, smoother, and more e
 
 | Evaluation Metric | Comparison |
 |---|---|
-| Accuracy | Deepseek (9.7) > Perplexity (9.5) |
-| Coherence | Deepseek (9.6) > Perplexity (9.4) |
-| Simplicity | Deepseek (9.8) > Perplexity (9.7) |
-| Speed | Deepseek (9.8) = ~ Perplexity(9.7) |
-| User Experience | Deepseek (9.7) > Perplexity (9.5) |
+| Accuracy | Chatgpt (9.7) > Perplexity (9.5) |
+| Coherence | Chatgpt (9.6) > Perplexity (9.4) |
+| Simplicity | Chatgpt (9.8) > Perplexity (9.7) |
+| Speed | Chatgpt (9.8) = ~ Perplexity(9.7) |
+| User Experience | Chatgpt (9.7) > Perplexity (9.5) |
 
 
 ## Result
-Thus, the experiment shows that prompt engineering significantly improves AI-generated summaries of technical, domain-specific content such as multi-crop digital twins for explainable AI-driven crop monitoring. Deepseek produced the most accurate and well-structured outputs, while Perplexity provided concise and easy-to-understand summaries. Overall, the Final User-Defined Prompt delivered the best results across both platforms.
+Thus, the experiment shows that prompt engineering significantly improves AI-generated summaries of technical, domain-specific content such as multi-crop digital twins for explainable AI-driven crop monitoring. Chatgpt produced the most accurate and well-structured outputs, while Perplexity provided concise and easy-to-understand summaries. Overall, the Final User-Defined Prompt delivered the best results across both platforms.
 
 
